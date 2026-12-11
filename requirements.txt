@@ -1,0 +1,9 @@
+Pillow>=11
+pillow-heif
+Pint
+numpy
+trimesh
+pypdf
+PyMuPDF
+cryptography
+tkinterdnd2

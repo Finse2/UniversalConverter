@@ -1,0 +1,36 @@
+test_images (test_converter.Tests.test_images) ... ok
+test_scan (test_converter.Tests.test_scan) ... ok
+test_units (test_converter.Tests.test_units) ... ok
+test_video (test_converter.Tests.test_video) ... ok
+test_3d (test_v2.V2Tests.test_3d) ... ok
+test_archive_roundtrip (test_v2.V2Tests.test_archive_roundtrip) ... ok
+test_archive_unsafe (test_v2.V2Tests.test_archive_unsafe) ... ok
+test_audio_video_metadata (test_v2.V2Tests.test_audio_video_metadata) ... ok
+test_currency (test_v2.V2Tests.test_currency) ... ok
+test_image_compression_and_identification (test_v2.V2Tests.test_image_compression_and_identification) ... ok
+test_numbers_and_text (test_v2.V2Tests.test_numbers_and_text) ... ok
+test_office_pdf (test_v2.V2Tests.test_office_pdf) ... ok
+test_pandoc (test_v2.V2Tests.test_pandoc) ... ok
+test_protection (test_v2.V2Tests.test_protection) ... ok
+test_single_archive (test_v2.V2Tests.test_single_archive) ... ok
+test_text_file (test_v2.V2Tests.test_text_file) ... ok
+test_cancelled_output (test_v3.V3Tests.test_cancelled_output) ... ok
+test_native_7z_expansion_limit (test_v3.V3Tests.test_native_7z_expansion_limit) ... ok
+test_native_7z_roundtrip (test_v3.V3Tests.test_native_7z_roundtrip) ... ok
+test_page_range_validation (test_v3.V3Tests.test_page_range_validation) ... ok
+test_pdf_merge_extract_split (test_v3.V3Tests.test_pdf_merge_extract_split) ... ok
+test_pdf_ocr (test_v3.V3Tests.test_pdf_ocr) ... ok
+test_pdf_password (test_v3.V3Tests.test_pdf_password) ... ok
+test_plugin_and_source_protection (test_v3.V3Tests.test_plugin_and_source_protection) ... ok
+test_queue_cancellation_and_collision (test_v3.V3Tests.test_queue_cancellation_and_collision) ... ok
+test_queue_parallel_and_history (test_v3.V3Tests.test_queue_parallel_and_history) ... ok
+test_target_image_and_preview (test_v3.V3Tests.test_target_image_and_preview) ... ok
+test_target_video_preview_codec (test_v3.V3Tests.test_target_video_preview_codec) ... ok
+test_update_check_mock (test_v3.V3Tests.test_update_check_mock) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 9.270s
+
+OK
+GUI pages: 22
+All pages raised; theme toggles OK.
